@@ -68,7 +68,7 @@
       "api-design",
       "rate-limiting"
     ],
-    "status": "pending"
+    "status": "drafted"
   },
   {
     "slug": "backing-up-a-single-sqlite-file",
